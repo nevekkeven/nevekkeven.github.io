@@ -1,0 +1,26 @@
+{
+    "pages": {
+        "vehicle-detection": {
+            "title": "Vehicle Detection",
+            "description": "A simple vehicle detection app made with PyTorch and OpenCV."
+        },
+        "sheepdog": {
+            "title": "Sheepdog",
+            "description": "A simple sheepdog game made with ReactJS."
+        }
+    },
+    "layouts": {
+        "app": {
+            "nav": {
+                "home": "Home",
+                "vehicle-detection": "Vehicle Detection",
+                "sheepdog": "Sheepdog",
+                "language": "Language"
+            }
+        },
+        "project": {
+            "git-repo": "Git repository",
+            "demo": "Demo"
+        }
+    }
+}

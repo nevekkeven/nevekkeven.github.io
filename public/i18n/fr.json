@@ -1,0 +1,26 @@
+{
+    "pages": {
+        "vehicle-detection": {
+            "title": "Détection de véhicules",
+            "description": "Une application simple de détection de véhicules faite avec PyTorch et OpenCV."
+        },
+        "sheepdog": {
+            "title": "Chien de berger",
+            "description": "Un jeu simple de chien de berger fait avec ReactJS."
+        }
+    },
+    "layouts": {
+        "app": {
+            "nav": {
+                "home": "Accueil",
+                "vehicle-detection": "Détection de véhicules",
+                "sheepdog": "Chien de berger",
+                "language": "Langue"
+            }
+        },
+        "project": {
+            "git-repo": "Dépôt Git",
+            "demo": "Démo"
+        }
+    }
+}

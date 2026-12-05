@@ -1,0 +1,10 @@
+<nav>
+  <label for="language-select">{{ 'layouts.app.nav.language' | transloco }}</label>
+  <select id="language-select" [value]="activeLanguage" (change)="setLanguage($event)">
+    <option value="fr">Français</option>
+    <option value="en">English</option>
+  </select>
+  <a routerLink="/">{{ 'layouts.app.nav.home' | transloco }}</a>
+  <a routerLink="/vehicle-detection">{{ 'layouts.app.nav.vehicle-detection' | transloco }}</a>
+  <a routerLink="/sheepdog">{{ 'layouts.app.nav.sheepdog' | transloco }}</a>
+</nav>
