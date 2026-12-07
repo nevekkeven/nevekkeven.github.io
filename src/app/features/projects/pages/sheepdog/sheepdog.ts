@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
-import { GitRepository } from '../../common/git-repository/git-repository';
+import { GitRepository } from '../../../../common/git-repository/git-repository';
 import { TranslocoPipe } from '@jsverse/transloco';
 
 @Component({
-  imports: [GitRepository, TranslocoPipe],
+  imports: [TranslocoPipe, GitRepository],
   selector: 'app-sheepdog',
   styleUrl: './sheepdog.scss',
   templateUrl: './sheepdog.html',
